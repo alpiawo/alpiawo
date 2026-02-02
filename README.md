@@ -1,4 +1,4 @@
-<h1 align="center">Hi there 👋, I'm Alpi Kurniawan</h1>
+<h1 align="center">Hi there 👋, I'm Alfi Kurniawan</h1>
 <p align="center">🔧 Tech Enthusiast | 🧠 Lifelong Learner | 💡 Problem Solver</p>
 
 ---
@@ -40,20 +40,6 @@
 
 ---
 
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alpiawo&show_icons=true&theme=radical&hide_border=true&count_private=true" width="40%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alpiawo&layout=compact&theme=radical&hide_border=true" width="40%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=alpiawo&theme=radical&hide_border=true" width="70%"/>
-</p>
-
-
----
-
 ### 🌐 Let’s Connect
 
 <p align="center">
@@ -75,9 +61,9 @@
 
 
 <div align="center">
-  <img src="https://c.tenor.com/qwhQZ8hTSakAAAAC/tenor.gif" width="200"/>
-  <img src="https://c.tenor.com/3SWIA_vd4f0AAAAC/tenor.gif" width="200"/>
-  <img src="https://i.giphy.com/Q5Ra0QQUpPYdlFmFrj.webp" width="200"/>
+  <img src="https://c.tenor.com/qwhQZ8hTSakAAAAC/tenor.gif" width="150"/>
+  <img src="https://c.tenor.com/3SWIA_vd4f0AAAAC/tenor.gif" width="150"/>
+  <img src="https://i.giphy.com/Q5Ra0QQUpPYdlFmFrj.webp" width="150"/>
 </div>
 
 ---
