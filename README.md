@@ -67,5 +67,3 @@
 </div>
 
 ---
-
-> 🎯 *“Keep building, keep learning — one line of code at a time.”*
