@@ -2,29 +2,32 @@
 
 # Luqman Alfi
 
-Web & IoT Developer
+**Fullstack Developer • UI Builder • Product Thinker**
 
-<p align="center">
-  <a href="https://luqmanalfi.web.id">Portfolio</a> ·
-  <a href="https://github.com/alpiawo">G uild clean, practical, and scalable digital products.  
-My work sits at the intersectio, backend logic, and product thinking.
+<p>
+  <a href="https://luqmanalfi.web.id">
+    <img src="https://img.shields.io/badge/Portfolio-luqmanalfi.web.id-111111?style=for-the-badge" alt="Portfolio" />
+  </a>
+  <a href="https://github.com/alpiawo">
+    <img src="https://img.shields.io/badge/GitHub-alpiawo-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+</p>
 
-I care about:
-
-* thoughtful UI
-* reusable architecture
-* maintainable code
-* fast, clear user experiences
+</div>
 
 ---
 
-## What I Do
+## About
 
-* Frontend development with React and modern UI systems
-* Backend development with ASP.NET and Node.js
-* Design systems and component libraries
-* Portfolio, dashboard, and internal product interfaces
-* IoT dashboard and data-driven application work
+I build clean digital products with a strong focus on structure, clarity, and user experience.
+My work spans frontend, backend, design systems, and IoT dashboards.
+
+I care about:
+
+* simple and maintainable architecture
+* reusable components
+* thoughtful UI
+* fast, practical execution
 
 ---
 
@@ -41,24 +44,31 @@ Git, Docker, Postman, Figma
 
 ---
 
+## What I’m building
+
+* design-aware web interfaces
+* reusable component systems
+* fullstack applications
+* portfolio and dashboard experiences
+
+---
+
 ## Featured
 
-* Personal portfolio: [luqmanalfi.web.id](https://luqmanalfi.web.id)
-* Open-source experiments and component work
-* Product-focused development across web and IoT
-
----
-
-## Currently
-
-* Building better UI systems
-* Refining fullstack workflows
-* Exploring stronger design-to-code execution
-* Shipping cleaner personal projects
-
----
-
-## Contact
-
-* GitHub: [@alpiawo](https://github.com/alpiawo)
 * Portfolio: [luqmanalfi.web.id](https://luqmanalfi.web.id)
+* GitHub: [@alpiawo](https://github.com/alpiawo)
+
+---
+
+## Current focus
+
+* building cleaner UI systems
+* improving component reuse
+* refining backend integration
+* shipping more polished personal projects
+
+---
+
+## Notes
+
+This profile is a living space for my work, experiments, and evolving style.
