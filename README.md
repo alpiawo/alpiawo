@@ -1,69 +1,101 @@
-<h1 align="center">Hi there 👋, I'm Alfi Kurniawan</h1>
-<p align="center">🔧 Tech Enthusiast | 🧠 Lifelong Learner | 💡 Problem Solver</p>
+<div align="center">
 
----
+# Hi, I'm Alpi
 
-### 🧑‍💻 About Me
-
-🎯 Passionate developer focused on building scalable and impactful applications using modern tech stacks.  
-🚀 Always exploring new technologies and sharpening my skill set.
-
-
----
-
-### 🚀 Tech Stack & Tools
-
-<!-- Frontend -->
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![ShadCN UI](https://img.shields.io/badge/ShadCN_UI-111827?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Material UI](https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
-
-<!-- Backend -->
-![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![CodeIgniter 4](https://img.shields.io/badge/CodeIgniter_4-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-
-<!-- Mobile -->
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-
----
-
-### 🌐 Let’s Connect
+Fullstack Developer • UI/UX Enthusiast • Builder of clean digital experiences
 
 <p align="center">
-  <a href="https://t.me/apiawwoka" target="_blank">
-    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/>
+  <a href="https://github.com/alpiawo">
+    <img src="https://img.shields.io/badge/GitHub-alpiawo-181717?style=for-the-badge&logo=github" alt="GitHub Badge" />
   </a>
-  <a href="https://www.instagram.com/luqmanalfi_/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  <a href="https://github.com/alpiawo?tab=repositories">
+    <img src="https://img.shields.io/badge/Projects-Open%20Source-0F172A?style=for-the-badge" alt="Projects Badge" />
   </a>
-  <a href="mailto:alpiyangini@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/alpiawo" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+</p>
+
+</div>
+
+---
+
+### About Me
+
+I’m a developer who enjoys turning ideas into polished, usable products.
+My focus is on building interfaces and systems that feel fast, clear, and maintainable.
+
+* Fullstack development with a strong focus on frontend experience
+* Comfortable working across UI, API, and product logic
+* Interested in design systems, component libraries, and reusable architecture
+* Always learning and refining my craft
+
+---
+
+### Tech Stack
+
+#### Frontend
+
+<p align="left">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/Shadcn_UI-000000?style=for-the-badge" alt="shadcn/ui" />
+</p>
+
+#### Backend
+
+<p align="left">
+  <img src="https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=.net&logoColor=white" alt="ASP.NET" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+</p>
+
+#### Tools
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
 </p>
 
 ---
 
+### GitHub Stats
 
 <div align="center">
-  <img src="https://c.tenor.com/qwhQZ8hTSakAAAAC/tenor.gif" width="150"/>
-  <img src="https://c.tenor.com/3SWIA_vd4f0AAAAC/tenor.gif" width="150"/>
-  <img src="https://i.giphy.com/Q5Ra0QQUpPYdlFmFrj.webp" width="150"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=alpiawo&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alpiawo&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
 </div>
 
 ---
+
+### Featured Work
+
+* Building reusable UI patterns and scalable component structure
+* Creating developer-friendly interfaces with a strong design foundation
+* Exploring registry-style component distribution for modern frontend workflows
+* Developing projects that balance aesthetics, clarity, and maintainability
+
+---
+
+### Current Focus
+
+* Improving component architecture
+* Building polished landing pages and profile experiences
+* Strengthening backend integration and API design
+* Learning better ways to ship reusable product systems
+
+---
+
+### Connect With Me
+
+<p align="left">
+  <a href="https://github.com/alpiawo">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
