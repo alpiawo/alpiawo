@@ -1,4 +1,5 @@
 {
+  "username": "alpiawo",
   "widgets": [
     {
       "widgetId": "header",
@@ -63,18 +64,21 @@
         "selectedSocials": [
           "github",
           "linkedin",
-          "medium",
           "email",
           "website",
-          "discord"
+          "telegram",
+          "instagram"
         ],
         "socialUrls": {
           "github": "https://github.com/alpiawo",
           "instagram": "https://www.instagram.com/luqmanalfi_/",
           "telegram": "https://t.me/alpiawo",
-          "website": "https://luqmanalfi.web.id"
+          "website": "https://luqmanalfi.web.id",
+          "linkedin": "https://linkedin.com/in/luqmanalfi",
+          "email": "mailto:luqmanalfikurniawandarwito@gmail.com"
         },
-        "badgeStyle": "for-the-badge"
+        "badgeStyle": "for-the-badge",
+        "hideBorder": false
       },
       "locked": false,
       "visible": true,
@@ -11627,5 +11631,10 @@
     "themeMode": "dark",
     "templateStyle": "native_simple"
   },
-  "templateId": "native_simple"
+  "templateId": "native_simple",
+  "profileSlug": "default",
+  "metadata": {
+    "revision": "rev_1797394294882_tmb73",
+    "updatedAt": "2026-12-16T04:11:38.648Z"
+  }
 }
