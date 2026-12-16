@@ -2,14 +2,8 @@ name: Update GitAscii
 
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - main
-    paths:
-      - "gitascii.json"
-      - ".github/workflows/gitascii.yml"
   schedule:
-    - cron: "17 3 * * 1"
+    - cron: '50 6 * * *'
 
 permissions:
   contents: write
@@ -21,7 +15,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 5
     steps:
       - name: Generate and Publish GitAscii SVGs
         uses: Igorcbraz/GitAscii/action@main
